@@ -22,7 +22,7 @@ This tool is designed for **Poker Researchers, Data Scientists, and Serious Play
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/yourusername/poker-vector-space-visualizer.git
+   git clone https://github.com/matt-k-wong/poker-vector-space-visualizer.git
    cd poker-vector-space-visualizer
    ```
 
